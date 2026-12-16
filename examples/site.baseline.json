@@ -1,0 +1,50 @@
+{
+ "algorithm": "HMAC-SHA256",
+ "created": "2026-12-01T09:00:00+00:00",
+ "exclude": [
+  "*.tmp"
+ ],
+ "files": {
+  "assets/app.js": {
+   "mode": "0644",
+   "mtime": 1797438923.460913,
+   "sha256": "dfa288a0eb085b10abbf51d96d9d620942d8317eae8d1a03a06d9953d073eb0f",
+   "size": 196,
+   "type": "file"
+  },
+  "config/settings.ini": {
+   "mode": "0644",
+   "mtime": 1797438923.511563,
+   "sha256": "e371cabe190f5fdbd3d811a215ca729bca1d402204b2b9e3f800356e3168f2d0",
+   "size": 97,
+   "type": "file"
+  },
+  "index.html": {
+   "mode": "0644",
+   "mtime": 1797438923.413497,
+   "sha256": "1ef98d1e4909913ea335d8c1dcf7866a895e0c51412d0dc612c559a90b62dcda",
+   "size": 219,
+   "type": "file"
+  },
+  "robots.txt": {
+   "mode": "0644",
+   "mtime": 1797438923.512825,
+   "sha256": "dad92c2d902ce9cea2a88018d25a79efa9ce1f9c0c99d3864671036b006e5a40",
+   "size": 33,
+   "type": "file"
+  },
+  "uploads/.keep": {
+   "mode": "0644",
+   "mtime": 1797438923.561557,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "size": 0,
+   "type": "file"
+  }
+ },
+ "format": "file-integrity-monitor/1",
+ "hmac": "158be3c400efe24f9a9b624cf8586c347fcef5144d08cb0fae1b42b5d450c0ab",
+ "include": [],
+ "root": "site",
+ "track_owner": false,
+ "unreadable": []
+}
